@@ -7,7 +7,6 @@
 
 ## Optional Fillings
 - Grated cheese
-- Diced ham
 - Mushrooms
 - Bell peppers
 - Fresh herbs (chives, parsley)
