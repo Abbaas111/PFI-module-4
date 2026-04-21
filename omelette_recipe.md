@@ -12,6 +12,7 @@
 - Bell peppers
 - Fresh herbs (chives, parsley)
 - Chilli
+- Parsley
 
 ## Instructions
 1. Crack the eggs into a bowl and whisk until well combined.
